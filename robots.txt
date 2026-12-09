@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rphon1.github.io/thehits-web/sitemap.xml
